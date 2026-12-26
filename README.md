@@ -19,7 +19,7 @@
 ## 🛠️ Languages and Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,nodejs,express,mongodb,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,nodejs,express,mongodb,git,github,vscode,sql,java" />
 </p>
 
 ## 📊 GitHub Statistics
