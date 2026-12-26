@@ -1,6 +1,6 @@
 
-<h1 align="center">Hi 👋, I'm Your Name</h1>
-<h3 align="center">Aspiring Software Developer | Python | Web Development</h3>
+<h1 align="center">Hi 👋, I'm vaishnav pawar</h1>
+<h3 align="center">Aspiring Software Developer | Data Engineering | Web Development</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Building+Projects;Learning+New+Technologies" />
@@ -11,7 +11,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 I'm a Computer Science student.
-- 🌱 Currently learning Python and Full Stack Development.
+- 🌱 Currently learning Data Engineering and Full Stack Development.
 - 💻 Interested in Software Development and Problem Solving.
 - 🚀 I enjoy building practical projects.
 - 🎯 Goal: Become a skilled software developer.
@@ -34,5 +34,5 @@
 
 ## 🤝 Connect With Me
 
-- LinkedIn: YOUR_LINKEDIN_LINK
-- Email: YOUR_EMAIL
+- LinkedIn: [YOUR_LINKEDIN_LINK](http://www.linkedin.com/in/vaishnav-pawar-59549928b)
+- Email: vaishnavmpawar19@gmail.com
