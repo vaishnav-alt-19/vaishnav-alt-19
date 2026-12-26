@@ -1,38 +1,71 @@
+&#x20;\<div align="center">
 
-<h1 align="center">Hi 👋, I'm vaishnav pawar</h1>
-<h3 align="center">Aspiring Software Developer | Data Engineering | Web Development</h3>
+# VAISHNAV PAWAR
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Building+Projects;Learning+New+Technologies" />
-</p>
+### Software Developer | Data Engineering | Web Development
+
+*Building practical solutions through code, curiosity and continuous learning.*
+
+\
+
+
+\</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 I'm a Computer Science student.
-- 🌱 Currently learning Data Engineering and Full Stack Development.
-- 💻 Interested in Software Development and Problem Solving.
-- 🚀 I enjoy building practical projects.
-- 🎯 Goal: Become a skilled software developer.
+- 🎓 Computer Science student passionate about technology.
+- 🌱 Currently exploring **Data Engineering and Full Stack Development**.
+- 💻 Interested in software development, databases and problem solving.
+- 🚀 I enjoy building practical projects and learning through implementation.
+- 🎯 Always looking to improve my technical skills and build impactful solutions.
 
-## 🛠️ Languages and Tools
+## 🛠️ Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,nodejs,express,mongodb,git,github,vscode,sql,java" />
-</p>
+**Programming Languages**
 
-## 📊 GitHub Statistics
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,cpp,java,js](https://skillicons.dev/icons?i=python,cpp,java,js)" />
+\</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
-</p>
+**Web Development**
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
-</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=html,css,nodejs,express](https://skillicons.dev/icons?i=html,css,nodejs,express)" /> \</p>
 
-## 🤝 Connect With Me
+**Databases & Data**
 
-- LinkedIn: [YOUR_LINKEDIN_LINK](http://www.linkedin.com/in/vaishnav-pawar-59549928b)
-- Email: vaishnavmpawar19@gmail.com
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" />
+\</p>
+
+**Tools & Platforms**
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
+\</p>
+
+## 📊 GitHub Analytics
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+
+\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+## 🤝 Let's Connect
+
+- **LinkedIn:** [Vaishnav Pawar](http://www.linkedin.com/in/vaishnav-pawar-59549928b)
+- **Email:** [vaishnavmpawar19@gmail.com](mailto\:vaishnavmpawar19@gmail.com)
+
+---
+
+\<div align="center">
+
+*Thanks for visiting my profile! ⭐*
+
+\</div>
