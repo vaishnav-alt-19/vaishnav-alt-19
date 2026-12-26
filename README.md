@@ -1,17 +1,17 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<img src="./profile.webp" width="160" alt="Vaishnav's profile avatar" />
+<img src="./profile.webp" width="160" alt="Vaishnav's profile avatar" />
 
-# VAISHNAV PAWAR
+# Hi 👋, I'm Vaishnav Pawar
 
 ### Software Developer | Data Engineering | Web Development
 
 *Building ideas into practical solutions through code and curiosity.*
 
-\
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](http://www.linkedin.com/in/vaishnav-pawar-59549928b)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vaishnavmpawar19@gmail.com)
 
-
-\</div>
+</div>
 
 ---
 
@@ -23,45 +23,67 @@
 - 🚀 I enjoy building practical projects and exploring new technologies.
 - 🎯 Focused on continuous learning and improving my development skills.
 
-## 🛠️ Tech Stack
+---
 
-**Languages**
+## 🛠️ Languages and Tools
 
-\<p> \<img src="[https://skillicons.dev/icons?i=python,cpp,java,js](https://skillicons.dev/icons?i=python,cpp,java,js)" /> \</p>
+**Programming Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,js&theme=dark" />
+</p>
 
 **Web Development**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,nodejs,express](https://skillicons.dev/icons?i=html,css,nodejs,express)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,nodejs,express&theme=dark" />
+</p>
 
 **Databases**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" />
+</p>
 
-**Tools**
+**Tools and Platforms**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+</p>
+
+---
 
 ## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=vaishnav-alt-19&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=vaishnav-alt-19\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vaishnav-alt-19&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=vaishnav-alt-19&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=vaishnav-alt-19\&theme=tokyonight\&hide_border=true)" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=vaishnav-alt-19&theme=tokyonight&hide_border=true" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=vaishnav-alt-19&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=vaishnav-alt-19\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<br/>
 
-\</div>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaishnav-alt-19&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
 ## 🤝 Let's Connect
 
-- 💼 LinkedIn: [Vaishnav Pawar](http://www.linkedin.com/in/vaishnav-pawar-59549928b)
-- 📧 Email: [vaishnavmpawar19@gmail.com](mailto\:vaishnavmpawar19@gmail.com)
+<p align="left">
+  <a href="http://www.linkedin.com/in/vaishnav-pawar-59549928b">
+    <img src="https://img.shields.io/badge/LinkedIn-Vaishnav%20Pawar-0A66C2?style=flat&logo=linkedin" />
+  </a>
+  <a href="mailto:vaishnavmpawar19@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=flat&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-\<div align="center">
+---
+
+<div align="center">
 
 *Thanks for visiting my profile! ⭐*
 
-\</div>
+</div>
