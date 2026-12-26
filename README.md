@@ -1,6 +1,14 @@
- <div align="center">
+<div align="center">
 
-<img src="./profile.webp" width="160" alt="Vaishnav's profile avatar" />
+<img src="./banner.png" width="100%" alt="Vaishnav's banner"/>
+
+<br/>
+
+<img src="./profile.webp"
+     width="150"
+     height="150"
+     style="border-radius: 50%; object-fit: cover;"
+     alt="Vaishnav's profile picture"/>
 
 # Hi 👋, I'm Vaishnav Pawar
 
